@@ -6,7 +6,7 @@ const contacts = [
   { icon: Mail, label: 'Email', value: 'mithileshsingh@example.com', href: 'mailto:mithileshsingh@example.com' },
   { icon: Github, label: 'GitHub', value: 'github.com/mithileshsingh', href: 'https://github.com/mithileshsingh' },
   { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/mithileshsingh', href: 'https://linkedin.com/in/mithileshsingh' },
-  { icon: Phone, label: 'WhatsApp', value: '+91 98765 43210', href: 'https://wa.me/919876543210' },
+  { icon: Phone, label: 'WhatsApp', value: '+91 9236259700', href: 'https://wa.me/9236259700' },
 ];
 
 export default function Contact() {
