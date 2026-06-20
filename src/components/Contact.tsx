@@ -3,7 +3,7 @@ import { useIntersectionObserver } from '../hooks';
 import { Mail, Github, Linkedin, Phone, Send, ArrowRight } from 'lucide-react';
 
 const contacts = [
-  { icon: Mail, label: 'Email', value: 'mithileshsingh@example.com', href: 'mailto:mithileshsingh@example.com' },
+  { icon: Mail, label: 'Email', value: 'mithileshsingh@example.com', href: 'mailto:mithileshcn9100@gmail.com' },
   { icon: Github, label: 'GitHub', value: 'github.com/mithileshsingh', href: 'https://github.com/mithileshsingh' },
   { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/mithileshsingh', href: 'https://linkedin.com/in/mithileshsingh' },
   { icon: Phone, label: 'WhatsApp', value: '+91 9236259700', href: 'https://wa.me/9236259700' },
